@@ -1,9 +1,9 @@
 {
   "profile": {
-    "name": "",
+    "name": "Dave Klee",
     "title": "Yearly Code Activity",
-    "subtitle": "Unified commits, lines, languages, and coding rhythms across GitHub accounts",
-    "website": "",
+    "subtitle": "Unified commits, lines, languages, and coding rhythms across @daveklee + @timelapsetech",
+    "website": "https://daveklee.com",
     "accent": "#34d399"
   },
   "timezone": "auto",
@@ -16,5 +16,26 @@
     "concurrency": 4,
     "excludeRepos": []
   },
-  "accounts": []
+  "accounts": [
+    {
+      "id": "daveklee",
+      "username": "daveklee",
+      "label": "daveklee",
+      "color": "#34d399",
+      "auth": {
+        "method": "env",
+        "tokenEnv": "GH_TOKEN_1"
+      }
+    },
+    {
+      "id": "timelapsetech",
+      "username": "timelapsetech",
+      "label": "timelapsetech",
+      "color": "#a78bfa",
+      "auth": {
+        "method": "env",
+        "tokenEnv": "GH_TOKEN_2"
+      }
+    }
+  ]
 }
